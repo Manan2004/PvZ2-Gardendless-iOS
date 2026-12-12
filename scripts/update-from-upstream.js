@@ -259,7 +259,9 @@ async function main() {
         } else {
           const rel = path.relative(localSrcDir, srcPath);
           const destPath = path.join(WWW_DIR, rel);
-          if (!fs.existsSync(destPath)) {
+          const srcStat = fs.statSync(srcPath);
+          const needsCopy = !fs.existsSync(destPath) || fs.statSync(destPath).size !== srcStat.size;
+          if (needsCopy) {
             fs.mkdirSync(path.dirname(destPath), { recursive: true });
             fs.copyFileSync(srcPath, destPath);
             copiedNative++;
@@ -268,7 +270,7 @@ async function main() {
       }
     }
     syncNative(path.join(localSrcDir, 'assets/resources/native'));
-    console.log(`  Copied ${copiedNative} new native assets.`);
+    console.log(`  Synced ${copiedNative} new/updated native assets.`);
   }
 
   // Save new configs

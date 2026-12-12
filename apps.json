@@ -22,9 +22,9 @@
       "versions": [
         {
           "version": "0.16.31",
-          "buildVersion": "01631",
-          "date": "2026-11-27",
-          "size": 1227083289,
+          "buildVersion": "1631",
+          "date": "2026-12-12",
+          "size": 1225826050,
           "downloadURL": "https://github.com/Manan2004/PvZ2-Gardendless-iOS/releases/download/v0.16.31/PvZ2_Gardendless.ipa",
           "localizedDescription": "### What's New in v0.16.31 (iOS Port)\n- **Upstream v0.16.31 Parity**:\n  - Added **Headbutter Lettuce** (plant, properties, animations, audio, and textures).\n  - Optimized animations for the Peashooter series and reverted low-frequency calculations.\n  - Added ~70 new levels (LOD / Piñata Party & seasonal levels).\n  - Updated GitHub Level window rating buttons (local only) and server domain fix.\n- *",
           "minOSVersion": "15.0"
@@ -68,7 +68,7 @@
       "title": "PvZ2 Gardendless v0.16.31 Released!",
       "identifier": "pvz2-gardendless-0-16-31",
       "caption": "Updated to PC version 0.16.31 with Buduh Boom, crash fixes, and new audio files.",
-      "date": "2026-11-27",
+      "date": "2026-12-12",
       "appID": "com.gardendless.pvz2",
       "imageURL": "https://raw.githubusercontent.com/Manan2004/PvZ2-Gardendless-iOS/main/screenshots/icon.png",
       "notify": true
