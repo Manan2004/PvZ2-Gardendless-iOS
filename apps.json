@@ -21,6 +21,15 @@
       ],
       "versions": [
         {
+          "version": "0.16.31.1",
+          "buildVersion": "016311",
+          "date": "2026-12-13",
+          "size": 1225826050,
+          "downloadURL": "https://github.com/Manan2004/PvZ2-Gardendless-iOS/releases/download/v0.16.31.1/PvZ2_Gardendless.ipa",
+          "localizedDescription": "### What's Fixed in v0.16.31.1\n- **Fixed Broken Plant & Card Icons**: Synced updated `v0.16.31` native sprite atlases (including `SeedPacker_tex` / `3a39d6e5-730c-49f7-8195-9a4e2a3c0ca8.png` and 15 other updated textures) so all seed packets, plant icons, mint family badges, and card borders render cleanly.\n- **Updater Fix**: Updated `scripts/update-from-upstream.js` to overwrite existing `native/",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.16.31",
           "buildVersion": "1631",
           "date": "2026-12-12",
@@ -64,6 +73,15 @@
     }
   ],
   "news": [
+    {
+      "title": "PvZ2 Gardendless v0.16.31.1 Released!",
+      "identifier": "pvz2-gardendless-0-16-31-1",
+      "caption": "New release v0.16.31.1 is now available in AltStore!",
+      "date": "2026-12-13",
+      "appID": "com.gardendless.pvz2",
+      "imageURL": "https://raw.githubusercontent.com/Manan2004/PvZ2-Gardendless-iOS/main/screenshots/icon.png",
+      "notify": true
+    },
     {
       "title": "PvZ2 Gardendless v0.16.31 Released!",
       "identifier": "pvz2-gardendless-0-16-31",
