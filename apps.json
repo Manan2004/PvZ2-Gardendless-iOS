@@ -2,7 +2,7 @@
   "name": "PvZ2 Gardendless iOS",
   "identifier": "com.gardendless.pvz2.source",
   "subtitle": "Plants vs. Zombies 2: Gardendless for iOS & iPadOS",
-  "description": "Official iOS port of Plants vs. Zombies 2: Gardendless, featuring touch controls, 120 FPS ProMotion support, auto-collect, auto fast-forward, and iPadOS optimizations.",
+  "description": "Unofficial iOS port of Plants vs. Zombies 2: Gardendless, featuring touch controls, 120 FPS ProMotion support, auto-collect, auto fast-forward, and iPadOS optimizations.",
   "iconURL": "https://raw.githubusercontent.com/Manan2004/PvZ2-Gardendless-iOS/main/screenshots/icon.png",
   "headerURL": "https://raw.githubusercontent.com/Manan2004/PvZ2-Gardendless-iOS/main/screenshots/settings-menu.jpg",
   "website": "https://github.com/Manan2004/PvZ2-Gardendless-iOS",
