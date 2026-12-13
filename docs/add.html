@@ -58,6 +58,7 @@
     .btn.flarestore { background: #e11d48; }
     .btn.sidestore { background: #9333ea; }
     .btn.altstore { background: #2453ff; }
+    .btn.livecontainer { background: #10b981; }
     .btn.secondary {
       background: rgba(255, 255, 255, 0.08);
       color: #e4e4e7;
@@ -94,7 +95,8 @@
       var stores = {
         altstore: { name: "AltStore", scheme: "altstore://source?url=" },
         sidestore: { name: "SideStore", scheme: "sidestore://source?url=" },
-        flarestore: { name: "FlareStore", scheme: "flarestore://source?url=" }
+        flarestore: { name: "FlareStore", scheme: "flarestore://source?url=" },
+        livecontainer: { name: "LiveContainer", scheme: "livecontainer://source?url=" }
       };
 
       var target = stores[store] || stores.altstore;

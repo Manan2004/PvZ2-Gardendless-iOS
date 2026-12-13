@@ -4,9 +4,9 @@ An iOS and iPadOS port of the fan-made PC game **Plants vs. Zombies 2: Gardendle
 
 ## Download & Installation
 
-### 📲 AltStore, SideStore & FlareStore Source (One-Click Updates)
+### 📲 AltStore, SideStore, FlareStore & LiveContainer Source (One-Click Updates)
 
-You can add this repository as a source in **AltStore**, **SideStore**, or **FlareStore** to install the app and receive automatic update notifications whenever a new version is released:
+You can add this repository as a source in **AltStore**, **SideStore**, **FlareStore**, or **LiveContainer** to install the app and receive automatic update notifications whenever a new version is released:
 
 <p align="left">
   <a href="https://manan2004.github.io/PvZ2-Gardendless-iOS/add.html?store=altstore">
@@ -20,6 +20,10 @@ You can add this repository as a source in **AltStore**, **SideStore**, or **Fla
   <a href="https://manan2004.github.io/PvZ2-Gardendless-iOS/add.html?store=flarestore">
     <img src="screenshots/add-to-flarestore.svg" alt="Add to FlareStore" height="52" />
   </a>
+  &nbsp;
+  <a href="https://manan2004.github.io/PvZ2-Gardendless-iOS/add.html?store=livecontainer">
+    <img src="screenshots/add-to-livecontainer.svg" alt="Add to LiveContainer" height="52" />
+  </a>
 </p>
 
 **Direct Source URL (Copy & Paste):**
@@ -28,7 +32,7 @@ https://raw.githubusercontent.com/Manan2004/PvZ2-Gardendless-iOS/main/apps.json
 ```
 
 #### How to Add the Source Manually:
-1. Open **AltStore**, **SideStore**, or **FlareStore** on your iPhone or iPad.
+1. Open **AltStore**, **SideStore**, **FlareStore**, or **LiveContainer** on your iPhone or iPad.
 2. Go to the **Sources** tab and tap the **+** button in the top-right corner.
 3. Paste `https://raw.githubusercontent.com/Manan2004/PvZ2-Gardendless-iOS/main/apps.json` and tap **Add**.
 4. Navigate to the **Browse** tab, locate **PvZ2 Gardendless**, and tap **FREE** or **UPDATE**!
