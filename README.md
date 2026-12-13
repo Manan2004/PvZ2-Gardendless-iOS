@@ -9,16 +9,16 @@ An iOS and iPadOS port of the fan-made PC game **Plants vs. Zombies 2: Gardendle
 You can add this repository as a source in **AltStore**, **SideStore**, or **FlareStore** to install the app and receive automatic update notifications whenever a new version is released:
 
 <p align="left">
-  <a href="altstore://source?url=https://raw.githubusercontent.com/Manan2004/PvZ2-Gardendless-iOS/main/apps.json">
-    <img src="https://img.shields.io/badge/Add%20to-AltStore-2453ff?style=for-the-badge&logo=apple&logoColor=white" alt="Add to AltStore" />
+  <a href="https://manan2004.github.io/PvZ2-Gardendless-iOS/add.html?store=altstore">
+    <img src="screenshots/add-to-altstore.svg" alt="Add to AltStore" height="52" />
   </a>
   &nbsp;
-  <a href="sidestore://source?url=https://raw.githubusercontent.com/Manan2004/PvZ2-Gardendless-iOS/main/apps.json">
-    <img src="https://img.shields.io/badge/Add%20to-SideStore-9333ea?style=for-the-badge&logo=apple&logoColor=white" alt="Add to SideStore" />
+  <a href="https://manan2004.github.io/PvZ2-Gardendless-iOS/add.html?store=sidestore">
+    <img src="screenshots/add-to-sidestore.svg" alt="Add to SideStore" height="52" />
   </a>
   &nbsp;
-  <a href="flarestore://source?url=https://raw.githubusercontent.com/Manan2004/PvZ2-Gardendless-iOS/main/apps.json">
-    <img src="screenshots/add-to-flarestore.png" alt="Add to FlareStore" height="44" />
+  <a href="https://manan2004.github.io/PvZ2-Gardendless-iOS/add.html?store=flarestore">
+    <img src="screenshots/add-to-flarestore.svg" alt="Add to FlareStore" height="52" />
   </a>
 </p>
 
